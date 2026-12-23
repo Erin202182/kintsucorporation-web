@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kintsucorporation.es/sitemap.xml
