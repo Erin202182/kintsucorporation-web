@@ -1,0 +1,8 @@
+Modelos 3D de la web de Kintsu Robotics Service: origen, autoría y licencias.
+
+robot-kintsu.json + robot-kintsu-color.jpg, robot-kintsu-mr.jpg, robot-kintsu-normal.jpg
+Robot humanoide de la portada: diseño propio de Kintsu, sin marca, generado con la IA de Meshy (meshy.ai).
+Licencia: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Atribución: «Modelo 3D generado con Meshy».
+Cambios: GLB convertido a JSON (posiciones de 16 bits, normales de 8 bits, UV) y texturas a JPG. No representa ningún robot comercial.
+
+El resto de la escena 3D (actuador genérico, piezas de la familia, mapa) se genera por código.
