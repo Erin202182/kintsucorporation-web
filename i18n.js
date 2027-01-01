@@ -1,7 +1,7 @@
 // Textos de la web en catalán e inglés. El español está en el HTML.
 window.KX_I18N = {
  ca: {
-  t_dev2:"Disponible", f5p:"Hiperautomatització del servei tècnic, enllaçada amb la resta d'apps de Kintsu: la feina de tot un equip d'oficina, automatitzada. Per exemple, reparteix les ordres de treball segons l'experiència, la distància i els venciments, i organitza la setmana de cada tècnic. S'afegeix a Kintsu Diagnose i a Kintsu Robotics Service.",
+  t_dev2:"Disponible", f5p:"Hiperautomatització del servei tècnic, enllaçada amb la resta d'apps de Kintsu: la feina de tot un equip d'oficina, automatitzada. Es posa en contacte amb el client, planifica tots els tècnics segons la seva experiència, la distància i els venciments, i manté al dia les avaries i les baixes. S'afegeix a Kintsu Diagnose i a Kintsu Robotics Service.",
   m_g:"L'actuador en 3D és un model genèric d'ona de deformació fet per Kintsu per explicar-ne les peces; no és un producte concret de cap fabricant.",
   h_t1:"Robots humanoides que tornen", h_t2:"a moure's",
   g_k:"L'eina per dins", g_t:"Així treballa Kintsu Robotics Service", g_cta:"Sol·licita una demo", g_cta2:"Sol·licita una demo →", g_opt:"Demo de l'eina", g_demo:"Dades d'exemple",
@@ -51,7 +51,7 @@ s_o:"Neix de la feina de camp, reparant equips, i ja s'ha fet servir en servei r
   ph1:"Fase 1", ph2:"Fase 2"
  },
  en: {
-  t_dev2:"Available", f5p:"Hyperautomation for field service, linked to the rest of the Kintsu apps: the work of a whole back-office team, automated. For example, it assigns work orders by experience, distance and due dates, and lays out each technician's week. It adds on to Kintsu Diagnose and Kintsu Robotics Service.",
+  t_dev2:"Available", f5p:"Hyperautomation for field service, linked to the rest of the Kintsu apps: the work of a whole back-office team, automated. It contacts the customer, schedules every technician by experience, distance and due dates, and keeps faults and absences up to date. It adds on to Kintsu Diagnose and Kintsu Robotics Service.",
   m_g:"The 3D actuator is a generic strain-wave model made by Kintsu to explain its parts; it is not a specific product from any manufacturer.",
   h_t1:"Humanoid robots that", h_t2:"move again",
   g_k:"Inside the tool", g_t:"How Kintsu Robotics Service works", g_cta:"Request a demo", g_cta2:"Request a demo →", g_opt:"Tool demo", g_demo:"Sample data",
