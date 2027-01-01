@@ -248,6 +248,14 @@ section:not(#inicio) .wrap>.col::before{content:"";position:absolute;inset:-64px
  .card,.steps li{background:var(--sheen),rgba(20,27,51,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
  #inicio::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(8,11,24,.55) 0%,rgba(8,11,24,.62) 45%,rgba(8,11,24,.15) 85%,transparent)}
 }
+
+.pvid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:var(--s4,32px);align-items:center;margin-top:56px}
+.pvid video{display:block;width:100%;aspect-ratio:9/16;height:auto;max-height:78vh;border-radius:16px;border:1px solid var(--line);background:#0B1022;box-shadow:0 24px 48px -24px rgba(0,0,0,.65)}
+.pvid .pvt{max-width:46ch}
+.pvid h3{font-size:clamp(26px,3vw,36px);margin-top:8px}
+.pvid .pvt>p{color:#C9CFE6;margin-top:16px}
+.pvid .legal a{color:var(--muted)}
+@media(max-width:760px){.pvid{grid-template-columns:1fr;gap:24px}.pvid video{max-width:340px;max-height:none;margin:0 auto}}
 </style>
 <script type="importmap">{"imports":{"three":"/vendor/three.module.min.js","three/addons/":"/vendor/jsm/"}}</script>
 </head>
@@ -311,6 +319,13 @@ section:not(#inicio) .wrap>.col::before{content:"";position:absolute;inset:-64px
    </div>
    <div class="buses" aria-label="Buses"><span>Bus CAN</span><span>Ethernet / DDS</span><span>EtherCAT</span><span>RS-485</span><span>USB</span><span data-i="s_csv">CSV and ROS logs</span></div>
   </div></div>
+
+  <div class="wrap pvid reveal">
+   <video controls playsinline preload="none" poster="/video/kintsu-presentacion-40s.jpg" width="720" height="1280" aria-label="Kintsu Robotics Service presentation video, 40 seconds"><source src="/video/kintsu-presentacion-40s.mp4" type="video/mp4"></video>
+   <div class="pvt card"><p class="kicker" data-i="pv_k">In 40 seconds</p><h3 data-i="pv_t">A robot stopped. Now what?</h3><p data-i="pv_p">Pick the robot, type the code or describe the symptom, and the tool tells you what may be failing, what to check and where to start. We are ready and looking for partners.</p>
+    <p class="legal" data-i="pv_n">Demo. AI-generated images; the screens are from the app, with demo data. Synthetic voice. Video in Spanish.</p>
+    <p class="legal">Music: “Happy Alley”, Kevin MacLeod (incompetech.com), trimmed and volume-adjusted; licensed under <a href="https://creativecommons.org/licenses/by/4.0/deed.en" rel="license noopener" target="_blank">CC BY 4.0</a>.</p></div>
+  </div>
 
   <div class="wrap tool">
    <div class="toolhead reveal"><div><p class="kicker" data-i="g_k">Inside the tool</p><h3 class="th" data-i="g_t">How Kintsu Robotics Service works</h3></div>
