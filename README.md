@@ -1,6 +1,6 @@
 # kintsucorporation-web
 
-Web pública de **Kintsu Robotics Service**, empresa de la familia Kintsu Corporation (https://kintsucorporation.es): proyecto en preparación de diagnóstico y mantenimiento de actuadores de robots humanoides y de otros robots, Barcelona.
+Web pública de **Kintsu Robotics Service**, empresa de la familia Kintsu Corporation (https://kintsucorporation.es): diagnóstico y mantenimiento de actuadores de robots humanoides y de otros robots, Barcelona.
 
 Web estática (HTML, CSS y JavaScript con three.js), servida con GitHub Pages. Sin cookies, sin analítica y sin recursos de terceros.
 
