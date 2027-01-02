@@ -1,7 +1,7 @@
 // Textos de la web en catalán e inglés. El español está en el HTML.
 window.KX_I18N = {
  ca: {
-  t_dev2:"Demo disponible", f5p:"Gestió del servei tècnic amb automatització: proposa la planificació dels tècnics segons els seus coneixements, la distància, la data i la càrrega; gestiona l'avaria des de l'avís fins al part signat; redacta els missatges al client, envia informes i enquestes, i detecta les visites afectades per una absència. Pensada per connectar-se amb Kintsu Diagnose i Kintsu Robotics Service.",
+  t_dev2:"Demostració en vídeo", f5p:"Gestió del servei tècnic amb automatització: proposa la planificació dels tècnics segons els seus coneixements, la distància, la data i la càrrega; gestiona l'avaria des de l'avís fins al part signat; redacta els missatges al client, envia informes i enquestes, i detecta les visites afectades per una absència. Pensada per connectar-se amb Kintsu Diagnose i Kintsu Robotics Service.",
   m_g:"L'actuador en 3D és un model genèric d'ona de deformació fet per Kintsu per explicar-ne les peces; no és un producte concret de cap fabricant.",
   h_t1:"Robots humanoides que tornen", h_t2:"a moure's",
   g_k:"L'eina per dins", g_t:"Així treballa Kintsu Robotics Service", g_cta:"Sol·licita una demo", g_cta2:"Sol·licita una demo →", g_opt:"Demo de l'eina", g_demo:"Dades d'exemple",
@@ -33,7 +33,7 @@ s_o:"Neix de la feina de camp, reparant equips, i ja s'ha fet servir en servei r
   f1p:"Diagnosi d'actuadors de més de 50 fabricants, d'autòmats (PLC) i de components de robots humanoides: codis amb la seva font, empremta sana, vida útil, taller i ordres de treball. Es complementa amb Kintsu Tangram, per gestionar el servei.", f_open:"Obrir l'app →",
   f2p:"Programari de diagnosi d'avaries per a empreses de servei tècnic de camp: causes, pàgina del manual, manteniment guiat i el coneixement que es queda a l'empresa. Es complementa amb Kintsu Tangram, per gestionar el servei.", f_open2:"Veure Kintsu Diagnose →",
   f3p:"Escaneig 3D de peces d'actuadors per mesurar el desgast i guiar el desmuntatge.",
-  f4p:"Anatomia humana en 3D per a estudiants de medicina, metges i infermeria. App per a Android i iPhone, en proves finals abans de sortir a la venda.",
+  f4p:"Anatomia humana en 3D per a estudiants de medicina i infermeria. App per a Android i iPhone, en proves finals abans de sortir a la venda.",
   p_k:"Principis", p_t:"Regles que no es negocien",
   p1t:"Només lectura", p1p:"Als robots dels clients mai no enviem ordres de moviment. Escoltem el bus i mesurem; el control continua sent vostre.",
   p2t:"Res inventat", p2p:"Cada codi i cada límit porta la seva font, i avisem quan no és oficial. El que és criteri propi es marca com a proposta de Kintsu.",
@@ -51,7 +51,7 @@ s_o:"Neix de la feina de camp, reparant equips, i ja s'ha fet servir en servei r
   ph1:"Fase 1", ph2:"Fase 2"
  },
  en: {
-  t_dev2:"Demo available", f5p:"Field service management with automation: it proposes the technicians' schedule by skills, distance, date and workload; handles each fault from the call to the signed report; drafts customer messages, sends reports and surveys, and flags visits affected by an absence. Designed to connect with Kintsu Diagnose and Kintsu Robotics Service.",
+  t_dev2:"Video demonstration", f5p:"Field service management with automation: it proposes the technicians' schedule by skills, distance, date and workload; handles each fault from the call to the signed report; drafts customer messages, sends reports and surveys, and flags visits affected by an absence. Designed to connect with Kintsu Diagnose and Kintsu Robotics Service.",
   m_g:"The 3D actuator is a generic strain-wave model made by Kintsu to explain its parts; it is not a specific product from any manufacturer.",
   h_t1:"Humanoid robots that", h_t2:"move again",
   g_k:"Inside the tool", g_t:"How Kintsu Robotics Service works", g_cta:"Request a demo", g_cta2:"Request a demo →", g_opt:"Tool demo", g_demo:"Sample data",
@@ -83,7 +83,7 @@ s_o:"Neix de la feina de camp, reparant equips, i ja s'ha fet servir en servei r
   f1p:"Diagnosis of actuators from more than 50 manufacturers, of PLCs and of humanoid robot components: sourced codes, healthy fingerprint, service life, workshop and work orders. It pairs with Kintsu Tangram to manage the service.", f_open:"Open the app →",
   f2p:"Fault diagnosis software for field service companies: causes, the manual page, guided maintenance and knowledge that stays in the company. It pairs with Kintsu Tangram to manage the service.", f_open2:"See Kintsu Diagnose →",
   f3p:"3D scanning of actuator parts to measure wear and guide teardown.",
-  f4p:"3D human anatomy for medical students, doctors and nurses. App for Android and iPhone, in final testing before going on sale.",
+  f4p:"3D human anatomy for medical and nursing students. App for Android and iPhone, in final testing before going on sale.",
   p_k:"Principles", p_t:"Rules we don't bend",
   p1t:"Read-only", p1p:"We never send motion commands to customer robots. We listen to the bus and measure; control stays with you.",
   p2t:"Nothing made up", p2p:"Every code and limit carries its source, and we flag it when it is not official. Our own criteria are marked as Kintsu proposals.",
